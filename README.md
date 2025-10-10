@@ -44,19 +44,19 @@ This paper use CIFAR-10, ImageNet, and robustness benchmarks CIFAR-10-C and IMAG
     ```bash
     cd imagenet
 
-    CUDA_VISIBLE_DEVICES=0 nohup python train_retina_pMSN.py --cos_lr_T 320 --weight-decay 0.0001 --model sew_resnet18 --output-dir ./logspmsn-retina \
+    CUDA_VISIBLE_DEVICES=0 nohup python train_retina_pMSN.py --cos_lr_T 320 --weight-decay 0.01 --model sew_resnet18 --output-dir ./logspmsn-retina \
         --tb --print-freq 4096 --amp --cache-dataset --T 4 --lr 0.1 -j 4 --epoch 320 --data-path /zjh/data/imagenet1_k \
         --load /zjh/Memory-Spiking-Neuron/resnet18-f37072fd.pth --resume ./psn/sew_resnet18_b64_lr0.1_T4_coslr320_sgd_8gpu_load_tet/checkpoint_max_test_acc1.pth \
         --tet -b 128 > retina_pmsn-18.out &
 
-    CUDA_VISIBLE_DEVICES=0 nohup python train_retina_pMSN.py --cos_lr_T 320 --weight-decay 0.0001 --model sew_resnet34 --output-dir ./logspmsn-retina \
+    CUDA_VISIBLE_DEVICES=0 nohup python train_retina_pMSN.py --cos_lr_T 320 --weight-decay 0.01 --model sew_resnet34 --output-dir ./logspmsn-retina \
         --tb --print-freq 4096 --amp --cache-dataset --T 4 --lr 0.1 -j 4 --epoch 320 --data-path /zjh/data/imagenet1_k \
         --load /zjh/Memory-Spiking-Neuron/resnet34-b627a593.pth --resume ./psn/sew_resnet34_b32_lr0.1_T4_coslr320_sgd_8gpu_load_tet/checkpoint_max_test_acc1.pth \
         --tet -b 128 > retina_pmsn-34.out &
 
     CUDA_VISIBLE_DEVICES=0,1,2,3 nohup python -m torch.distributed.launch --master_port 29507 --nproc_per_node=3 --use_env train_retina_mpsn_50.py \
         --cos_lr_T 320 --model sew_resnet50 --output-dir ./logspmsn-retina --tb --print-freq 4096 --amp --cache-dataset --T 4 \
-        --lr 0.005 -j 4 --epoch 320 --data-path /zjh/data/imagenet1_k \
+        --lr 0.01 -j 4 --epoch 320 --data-path /zjh/data/imagenet1_k \
         --resume ./psn/sew_resnet50_b64_lr0.01_T4_coslr320_sgd_4gpu_load_tet/checkpoint_max_test_acc1.pth \
         --tet -b 64 > retina_pmsn-50.out &
     ```
