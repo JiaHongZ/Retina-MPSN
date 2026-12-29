@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the published paper below."
+type: software
+title: "Retina-MPSN research code"
+repository-code: "https://github.com/JiaHongZ/Retina-MPSN"
+authors:
+  - family-names: "Zhang"
+    given-names: "Jiahong"
+  - family-names: "Wang"
+    given-names: "Kexin"
+  - family-names: "Yao"
+    given-names: "Man"
+  - family-names: "Xu"
+    given-names: "Han"
+  - family-names: "Zhou"
+    given-names: "Peng"
+  - family-names: "Xu"
+    given-names: "Bo"
+  - family-names: "Li"
+    given-names: "Guoqi"
+preferred-citation:
+  type: article
+  title: "Enhancing robustness of spiking neural networks through retina-like coding and memory-based neurons"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiahong"
+    - family-names: "Wang"
+      given-names: "Kexin"
+    - family-names: "Yao"
+      given-names: "Man"
+    - family-names: "Xu"
+      given-names: "Han"
+    - family-names: "Zhou"
+      given-names: "Peng"
+    - family-names: "Xu"
+      given-names: "Bo"
+    - family-names: "Li"
+      given-names: "Guoqi"
+  journal: "Neural Networks"
+  doi: "10.1016/j.neunet.2025.107950"
+  url: "https://doi.org/10.1016/j.neunet.2025.107950"
+  year: 2026
