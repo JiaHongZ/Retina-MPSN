@@ -1,5 +1,13 @@
 # Retina-MPSN
 
+> **Paper:** [Enhancing robustness of spiking neural networks through retina-like coding and memory-based neurons](https://doi.org/10.1016/j.neunet.2025.107950) · **DOI:** [10.1016/j.neunet.2025.107950](https://doi.org/10.1016/j.neunet.2025.107950) · **Journal:** Neural Networks (2026)
+
+Official research code for corruption-robust spiking neural networks using retina-like coding and memory-based spiking neurons (MSN/MPSN). Experiments include CIFAR-10-C and ImageNet-C.
+
+**Research topics:** spiking neural networks; corruption robustness; retina-like coding; memory-based spiking neurons; CIFAR-10-C; ImageNet-C.
+
+**Citation:** See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and the canonical published article DOI.
+
 This repository provides the official implementation of our paper "Enhancing Robustness of Spiking Neural Networks Through Retina-Like Coding and Memory-Based Neurons", accepted by Neural Networks.
 
 The code is modified by https://github.com/fangwei123456/Parallel-Spiking-Neuron.
